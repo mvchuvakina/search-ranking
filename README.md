@@ -6,7 +6,7 @@
 
 [Ноутбук на GitHub](https://github.com/mvchuvakina/search-ranking/blob/main/search-ranking-solution.ipynb) 
 
-· [Открыть в Google Colab](https://colab.research.google.com/github/mvchuvakina/search-ranking/blob/main/search-ranking-solution.ipynb)
+[Открыть в Google Colab](https://colab.research.google.com/github/mvchuvakina/search-ranking/blob/main/search-ranking-solution.ipynb)
 
 ## Запуск в Google Colab
 
