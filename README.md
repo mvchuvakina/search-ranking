@@ -10,11 +10,11 @@
 
 Базовый подход — сортировка по `pctr`, исходной оценке вероятности открытия карточки. Обучаем модели LightGBM, чтобы учесть дополнительные признаки и различать вклад открытия карточки и контакта. Число итераций и веса ансамбля выбираем по NDCG@10 на двух последних днях обучения.
 
-[Ноутбук на GitHub](https://github.com/mvchuvakina/search-ranking/blob/main/search-ranking-solution.ipynb) 
+[Ноутбук на GitHub](https://github.com/mvchuvakina/search-ranking/blob/main/search_ranking_solution.ipynb) 
 
-[Открыть в Google Colab](https://colab.research.google.com/github/mvchuvakina/search-ranking/blob/main/search-ranking-solution.ipynb)
+[Открыть в Google Colab](https://colab.research.google.com/github/mvchuvakina/search-ranking/blob/main/search_ranking_solution.ipynb)
 
-Результат на скрытом тесте Stepik — NDCG@10 = 0,29462823 на 10 466 выдачах.
+**Результат на скрытом тесте Stepik — NDCG@10 = 0,29462823 на 10 466 выдачах.**
 
 ## Запуск в Google Colab
 
