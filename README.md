@@ -2,8 +2,6 @@
 
 Решение задания Stepik по ранжированию объявлений внутри поисковой выдачи. Цель — поднять объявления, которые покупатель откроет или по которым свяжется с продавцом. Вес открытия карточки равен **1**, а вес контакта — **3**.
 
-**Результат на скрытом тесте Stepik — NDCG@10 = 0,29462823 на 10 466 выдачах.**
-
 [Ноутбук на GitHub](https://github.com/mvchuvakina/search-ranking/blob/main/search-ranking-solution.ipynb) 
 
 [Открыть в Google Colab](https://colab.research.google.com/github/mvchuvakina/search-ranking/blob/main/search-ranking-solution.ipynb)
